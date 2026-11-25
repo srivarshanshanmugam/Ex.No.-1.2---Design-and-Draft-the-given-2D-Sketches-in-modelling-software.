@@ -37,6 +37,6 @@
 
  ## OUTPUT
  
- 
+[EDM EXP 1.2 .pdf](https://github.com/user-attachments/files/35397820/EDM.EXP.1.2.pdf)
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
